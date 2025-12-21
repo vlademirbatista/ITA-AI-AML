@@ -21,7 +21,7 @@ Sonora addresses these issues by combining:
 
 ## 📂 What’s Inside
 
-- `ITA_AI_AML_SONORA_20251004.ipynb`: main notebook with the full pipeline.  
+- Main notebook with the full pipeline.  
 - Data preparation and cleaning routines.  
 - Model training and evaluation (Gradient Boosting, XGBoost as baseline).  
 - Threshold analysis and performance metrics (recall, precision, F1, ROC, PR curves).  
